@@ -9,6 +9,7 @@ const Course = lazy(() => import('../course/course.jsx'));
 const Onboarding = lazy(() => import('../onboarding/index.jsx'));
 const ConnectedCourseCreator = lazy(() => import('../course_creator/course_creator.jsx'));
 const ArticleFinder = lazy(() => import('../article_finder/article_finder.jsx'));
+const SearchTool = lazy(() => import('../search_tool/search_tool.jsx'));
 const AdminAlerts = lazy(() => import('../alerts/admin_alerts.jsx'));
 const AlertsStats = lazy(() => import('../alerts/ai_edit_alerts_stats.jsx'));
 const RecentActivityHandler = lazy(() => import('../activity/recent_activity_handler.jsx'));
@@ -74,6 +75,7 @@ const routes = () => {
         <Route path="/detector_comparison/*" element={<DetectorComparison />} />
         <Route path="/settings" element={<SettingsHandler />} />
         <Route path="/article_finder" element={<ArticleFinder />} />
+        <Route path="/search_tool" element={<SearchTool />} />
         <Route path="/training/*" element={<TrainingApp />} />
         <Route path="/training_module_drafts/*" element={<TrainingModuleComposer />} />
         <Route path="/tickets/dashboard" element={<TicketsHandler />} />
