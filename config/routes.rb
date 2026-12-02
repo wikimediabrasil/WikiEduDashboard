@@ -394,6 +394,10 @@ Rails.application.routes.draw do
   # Article Finder
   get 'article_finder' => 'article_finder#index'
 
+  # Standalone Search Tool
+  get 'search_tool' => 'search_tool#index'
+  get 'search_tool/results' => 'search_tool#results', defaults: { format: :json }
+
   # Reports and analytics
   get 'analytics(/*any)' => 'analytics#index'
   post 'analytics(/*any)' => 'analytics#results'
